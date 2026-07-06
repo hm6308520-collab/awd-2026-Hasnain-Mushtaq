@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Hasnain Mushtaq</h1>
+    <p>Software Engineering Student<p>
+    </p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        I am a Software Engineering student passionate about web development and programming.
+        I enjoy learning new technologies and improving my coding skills.
+    </p>
+
+    <h2>Education</h2>
+    <ul>
+        <li>BS Software Engineering</li>
+        <li>Pak Austria University</li>
+    </ul>
+
+    <h2>Career Goals</h2>
+    <p>
+        My goal is to become a professional Full Stack Web Developer and Software Engineer.
+        I want to work on modern web applications and contribute to the IT industry.
+    </p>
+
+    <h2>Hobbies</h2>g
+    <ul>
+        <li>Programming</li>
+        <li>Playing video games</li>
+        <li>Reading Books</li>
+        <li>Playing Cricket</li>
+    </ul>
+
+    <h2>Dreams</h2> 
+    <p>
+        My dream is to build innovative software solutions, work for an international software company,
+        and continue learning throughout my career.
+    </p>
+
+    <button onclick="showMessage()">Click Me</button>
+    <p id="message"></p>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
